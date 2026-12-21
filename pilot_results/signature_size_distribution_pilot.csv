@@ -1,0 +1,6 @@
+algorithm,signature_size_bytes,frequency,sample_n
+RSA-PSS (3072),384,200,200
+ECDSA (P-256),70,38,200
+ECDSA (P-256),71,101,200
+ECDSA (P-256),72,61,200
+Ed25519,64,200,200

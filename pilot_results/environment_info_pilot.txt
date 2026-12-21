@@ -1,0 +1,15 @@
+PENGUJIAN AWAL - INFORMASI LINGKUNGAN
+Tanggal/waktu: 21 Desember 2026, 09.41 WIB (02.41 UTC)
+Platform: Google Colab CPU runtime (tanpa GPU/TPU)
+CPU: Intel Xeon sekitar 2,20 GHz
+CPU yang terdeteksi: 2 logical CPU; 1 physical core terdeteksi
+RAM: 12,67 GiB
+Sistem operasi: Ubuntu 24.04.5 LTS
+Python: 3.13.18
+cryptography: 51.0.1
+OpenSSL backend cryptography: 4.1.1
+NumPy: 2.4.6
+pandas: 2.2.3
+Matplotlib: 3.10.0
+
+Catatan: informasi ini berasal dari log sesi pengujian awal yang tercantum dalam draf proposal.

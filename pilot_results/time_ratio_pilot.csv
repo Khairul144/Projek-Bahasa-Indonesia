@@ -1,0 +1,10 @@
+operation,numerator_algorithm,denominator_algorithm,mean_time_ratio,interpretation,definition
+keygen,RSA-PSS (3072),ECDSA (P-256),3180.205756955317,RSA-PSS (3072) memerlukan waktu 3180.21 kali lebih lama daripada ECDSA (P-256),mean time(numerator) / mean time(denominator)
+keygen,RSA-PSS (3072),Ed25519,2874.729012661535,RSA-PSS (3072) memerlukan waktu 2874.73 kali lebih lama daripada Ed25519,mean time(numerator) / mean time(denominator)
+keygen,ECDSA (P-256),Ed25519,0.9039443458569671,ECDSA (P-256) memerlukan waktu 1.11 kali lebih singkat daripada Ed25519,mean time(numerator) / mean time(denominator)
+signing,RSA-PSS (3072),ECDSA (P-256),60.847248387098546,RSA-PSS (3072) memerlukan waktu 60.85 kali lebih lama daripada ECDSA (P-256),mean time(numerator) / mean time(denominator)
+signing,RSA-PSS (3072),Ed25519,42.82658595341643,RSA-PSS (3072) memerlukan waktu 42.83 kali lebih lama daripada Ed25519,mean time(numerator) / mean time(denominator)
+signing,ECDSA (P-256),Ed25519,0.7038376769473929,ECDSA (P-256) memerlukan waktu 1.42 kali lebih singkat daripada Ed25519,mean time(numerator) / mean time(denominator)
+verification,RSA-PSS (3072),ECDSA (P-256),0.7080610180640776,RSA-PSS (3072) memerlukan waktu 1.41 kali lebih singkat daripada ECDSA (P-256),mean time(numerator) / mean time(denominator)
+verification,RSA-PSS (3072),Ed25519,0.4404537068171591,RSA-PSS (3072) memerlukan waktu 2.27 kali lebih singkat daripada Ed25519,mean time(numerator) / mean time(denominator)
+verification,ECDSA (P-256),Ed25519,0.6220561442874112,ECDSA (P-256) memerlukan waktu 1.61 kali lebih singkat daripada Ed25519,mean time(numerator) / mean time(denominator)

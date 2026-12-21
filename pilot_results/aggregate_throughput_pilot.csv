@@ -1,0 +1,7 @@
+operation,algorithm,mean_time_us_per_op,aggregate_throughput_ops_per_sec,definition
+signing,RSA-PSS (3072),2666.35125,375.0443607157909,total operations across equal-sized batches / total elapsed batch time; equivalently 1e6 / mean µs per op
+signing,ECDSA (P-256),43.820408,22820.417372654312,total operations across equal-sized batches / total elapsed batch time; equivalently 1e6 / mean µs per op
+signing,Ed25519,62.259253,16061.869550538937,total operations across equal-sized batches / total elapsed batch time; equivalently 1e6 / mean µs per op
+verification,RSA-PSS (3072),68.170453,14669.111851141726,total operations across equal-sized batches / total elapsed batch time; equivalently 1e6 / mean µs per op
+verification,ECDSA (P-256),96.277653,10386.626271415236,total operations across equal-sized batches / total elapsed batch time; equivalently 1e6 / mean µs per op
+verification,Ed25519,154.773253,6461.064690550892,total operations across equal-sized batches / total elapsed batch time; equivalently 1e6 / mean µs per op

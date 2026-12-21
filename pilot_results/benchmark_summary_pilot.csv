@@ -1,0 +1,19 @@
+metric,algorithm,unit,n_observations,mean,sample_sd,median,minimum,maximum,observation_definition,data_scope
+keygen,RSA-PSS (3072),ms/pasangan kunci,30,264.052484,141.694,253.301,38.513,556.402,30 pengukuran terpisah per algoritma,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+keygen,ECDSA (P-256),ms/pasangan kunci,30,0.08303,0.0333,,,,30 pengukuran terpisah per algoritma,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+keygen,Ed25519,ms/pasangan kunci,30,0.091853,0.0293,,,,30 pengukuran terpisah per algoritma,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+signing,RSA-PSS (3072),µs/operasi,10,2666.35125,379.34,,,,10 pengamatan tingkat batch per algoritma; setiap batch memuat 1.000 operasi,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+signing,ECDSA (P-256),µs/operasi,10,43.820408,10.8,,,,10 pengamatan tingkat batch per algoritma; setiap batch memuat 1.000 operasi,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+signing,Ed25519,µs/operasi,10,62.259253,19.22,,,,10 pengamatan tingkat batch per algoritma; setiap batch memuat 1.000 operasi,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+verification,RSA-PSS (3072),µs/operasi,10,68.170453,5.7,,,,10 pengamatan tingkat batch per algoritma; setiap batch memuat 1.000 operasi,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+verification,ECDSA (P-256),µs/operasi,10,96.277653,6.15,,,,10 pengamatan tingkat batch per algoritma; setiap batch memuat 1.000 operasi,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+verification,Ed25519,µs/operasi,10,154.773253,2.35,,,,10 pengamatan tingkat batch per algoritma; setiap batch memuat 1.000 operasi,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+public_key_size,RSA-PSS (3072),byte,1,422.0,,,,,DER SubjectPublicKeyInfo; distribusi sampel tidak tersedia pada ringkasan,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+public_key_size,ECDSA (P-256),byte,1,91.0,,,,,DER SubjectPublicKeyInfo; distribusi sampel tidak tersedia pada ringkasan,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+public_key_size,Ed25519,byte,1,44.0,,,,,DER SubjectPublicKeyInfo; distribusi sampel tidak tersedia pada ringkasan,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+private_key_size,RSA-PSS (3072),byte,1,1794.0,,,,,DER PKCS#8 tanpa enkripsi; distribusi sampel tidak tersedia pada ringkasan,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+private_key_size,ECDSA (P-256),byte,1,138.0,,,,,DER PKCS#8 tanpa enkripsi; distribusi sampel tidak tersedia pada ringkasan,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+private_key_size,Ed25519,byte,1,48.0,,,,,DER PKCS#8 tanpa enkripsi,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+signature_size,RSA-PSS (3072),byte,200,384.0,,,384.0,384.0,keluaran signing; 200 sampel,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+signature_size,ECDSA (P-256),byte,200,71.115,,,70.0,72.0,DER keluaran signing; 200 sampel,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
+signature_size,Ed25519,byte,200,64.0,,,64.0,64.0,keluaran signing; 200 sampel,ringkasan pengujian awal dari log notebook pembungkus; bukan raw CSV
